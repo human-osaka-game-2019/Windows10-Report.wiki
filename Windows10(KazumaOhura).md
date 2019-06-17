@@ -104,3 +104,12 @@ Windows10だけでこれだけの種類がある。
 >>これは上記Mobileの企業向けのエディションである。  
 ### IoT Core ###
 >このエディションは組み込み機器向けのエディション。  
+  
+## 参考Webページ ##  
+[WindowsUpdate](https://boxil.jp/beyond/a5220/)  
+[VersionNumber&BuildNumber1](https://pcinformation.info/windows/version-build-difference.html)  
+[VersionNumber&BuildNumber2](https://www.atmarkit.co.jp/icd/root/69/65528369.html)  
+[InsiserPreview](https://insider.windows.com/ja-jp/about-windows-insider-program/)  
+[SandBox](https://forest.watch.impress.co.jp/docs/news/1159349.html)  
+[WSL](https://www.buildinsider.net/enterprise/wsl/01)  
+[WindowsEdition]("https://www.pc-koubou.jp/magazine/26")
