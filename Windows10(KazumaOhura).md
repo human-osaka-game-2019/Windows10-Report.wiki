@@ -112,4 +112,4 @@ Windows10だけでこれだけの種類がある。
 [InsiserPreview](https://insider.windows.com/ja-jp/about-windows-insider-program/)  
 [SandBox](https://forest.watch.impress.co.jp/docs/news/1159349.html)  
 [WSL](https://www.buildinsider.net/enterprise/wsl/01)  
-[WindowsEdition]("https://www.pc-koubou.jp/magazine/26")
+[WindowsEdition]("https://www.pc-koubou.jp/magazine/26")  
