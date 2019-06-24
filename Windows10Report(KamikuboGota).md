@@ -1,15 +1,15 @@
 # Windows10レポート
 ## アップデート履歴
-|配布日|  バージョン  |  ビルド  |  コード名  |  アップデート名称  |　 概要   |
-|:----:|:------------:|:--------:|:----------:|:------------------:|:--------:|
-|2015/07/29|1507|10240|Threshold(TH1)|RTM|最初のWindows10|
-|2015/11/12|1511|10586|Threshold2(TH2)|November Update|最初のアップデート|
-|2016/08/02|1607|14393|Redstone1(RS1)|Anniversary Update|新シリーズ。Pen、コルタナ強化。WindowsHello|
-|2017/04/11|1703|15063|Redstone2(RS2)|Creators Update|3D、MR対応。 ここから年2回のアップデート|
-|2017/10/17|1709|16299|Redstone3(RS3)|Fall Creators Update|Fluent Design。OneDrive OnDemand。マイ連絡先|
-|2018/04/30|1803|17134|Redstone4(RS4)|April 2018 Update|Windows Timeline、近距離共有、診断データ|
-|2018/10/02|1809|17763|Redstone5(RS5)|October 2018 Update|Sets。Redstoneシリーズの最後|
-|2019/05/21|1903|18362|19H1|May 2019 Update|今回のアップデート|
+|配布日|   バージョン   |   ビルド   |   コード名   |   アップデート名称   |   概要   |
+|:----:|:--------------:|:----------:|:------------:|:--------------------:|:--------:|
+|2015/07/29| 1507 | 10240 |Threshold(TH1)|RTM|最初のWindows10|
+|2015/11/12| 1511 | 10586 |Threshold2(TH2)|November Update|最初のアップデート|
+|2016/08/02| 1607 | 14393 |Redstone1(RS1)|Anniversary Update|新シリーズ。Pen、コルタナ強化。WindowsHello|
+|2017/04/11| 1703 | 15063 |Redstone2(RS2)|Creators Update|3D、MR対応。 ここから年2回のアップデート|
+|2017/10/17| 1709 | 16299 |Redstone3(RS3)|Fall Creators Update|Fluent Design。OneDrive OnDemand。マイ連絡先|
+|2018/04/30| 1803 | 17134 |Redstone4(RS4)|April 2018 Update|Windows Timeline、近距離共有、診断データ|
+|2018/10/02| 1809 | 17763 |Redstone5(RS5)|October 2018 Update|Sets。Redstoneシリーズの最後|
+|2019/05/21| 1903 | 18362 |19H1|May 2019 Update|今回のアップデート|
 *****
 
 ## 今回のアップデートの大まかな内容
