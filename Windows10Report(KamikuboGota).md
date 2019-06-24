@@ -1,7 +1,7 @@
 # Windows10レポート
 ## アップデート履歴
-|配布日|バージョン|ビルド|コード名|アップデート名称|　 概要   |
-|:----:|:--------:|:----:|:------:|:--------------:|:--------:|
+|配布日|  バージョン  |  ビルド  |  コード名  |  アップデート名称  |　 概要   |
+|:----:|:------------:|:--------:|:----------:|:------------------:|:--------:|
 |2015/07/29|1507|10240|Threshold(TH1)|RTM|最初のWindows10|
 |2015/11/12|1511|10586|Threshold2(TH2)|November Update|最初のアップデート|
 |2016/08/02|1607|14393|Redstone1(RS1)|Anniversary Update|新シリーズ。Pen、コルタナ強化。WindowsHello|
@@ -19,7 +19,8 @@
 * デバイスの継続的な管理を簡素化するための機能強化
 * 生産性向上を目的としての機能強化
 
- 詳しくは[こちら](https://blogs.windows.com/japan/2019/05/30/what-s-new-for-it-pros-in-windows-10-version-1903/#4vzLwuk47m1aF8Ku.97)
+ 詳しくは[こちら](https://blogs.windows.com/japan/2019/05/30/what-s-new-for-it-pros-in-windows-10-version-1903/#4vzLwuk47m1aF8Ku.97
+)
 
 ## バージョン番号、ビルド番号
 
@@ -64,4 +65,19 @@ Windows 10からLinuxを利用するための仕組み。
 
 ## 参考Webページ
 
-[https://blogs.windows.com/japan/2019/05/30/what-s-new-for-it-pros-in-windows-10-version-1903/#4vzLwuk47m1aF8Ku.97](https://blogs.windows.com/japan/2019/05/30/what-s-new-for-it-pros-in-windows-10-version-1903/#4vzLwuk47m1aF8Ku.97)[https://www.atmarkit.co.jp/icd/root/69/65528369.html](https://www.atmarkit.co.jp/icd/root/69/65528369.html)[https://www.atmarkit.co.jp/ait/articles/1804/13/news024.html](https://www.atmarkit.co.jp/ait/articles/1804/13/news024.html)[https://ascii.jp/elem/000/001/099/1099995/](https://ascii.jp/elem/000/001/099/1099995/)[https://forest.watch.impress.co.jp/docs/news/1159349.html](https://forest.watch.impress.co.jp/docs/news/1159349.html)[https://www.atmarkit.co.jp/ait/articles/1903/18/news031.html](https://www.atmarkit.co.jp/ait/articles/1903/18/news031.html)[https://pc-karuma.net/windows-10-edition/](https://pc-karuma.net/windows-10-edition/)
+[https://blogs.windows.com/japan/2019/05/30/what-s-new-for-it-pros-in-windows-10-version-1903/#4vzLwuk47m1aF8Ku.97
+](https://blogs.windows.com/japan/2019/05/30/what-s-new-for-it-pros-in-windows-10-version-1903/#4vzLwuk47m1aF8Ku.97
+)
+
+[https://www.atmarkit.co.jp/icd/root/69/65528369.html](https://www.atmarkit.co.jp/icd/root/69/65528369.html
+)
+
+[https://www.atmarkit.co.jp/ait/articles/1804/13/news024.html](https://www.atmarkit.co.jp/ait/articles/1804/13/news024.html)
+
+[https://ascii.jp/elem/000/001/099/1099995/](https://ascii.jp/elem/000/001/099/1099995/)
+
+[https://forest.watch.impress.co.jp/docs/news/1159349.html](https://forest.watch.impress.co.jp/docs/news/1159349.html)
+
+[https://www.atmarkit.co.jp/ait/articles/1903/18/news031.html](https://www.atmarkit.co.jp/ait/articles/1903/18/news031.html)
+
+[https://pc-karuma.net/windows-10-edition/](https://pc-karuma.net/windows-10-edition/)
