@@ -1,6 +1,6 @@
 # Windows10レポート
 ## アップデート履歴
-|配布日|   ver   |  build   |   コード名   |   アップデート名称   |   概要   |
+|配布日|   バージョン   |   ビルド   |   コード名   |   アップデート名称   |   概要   |
 |:----:|:--------------:|:----------:|:------------:|:--------------------:|:--------:|
 |2015/07/29| 1507 | 10240 |Threshold(TH1)|RTM|最初のWindows10|
 |2015/11/12| 1511 | 10586 |Threshold2(TH2)|November Update|最初のアップデート|
@@ -15,7 +15,7 @@
 ## 今回のアップデートの大まかな内容
 
 * セキュリティ機能の追加
-* 更新の簡素化
+* 展開と更新の管理を効率化
 * デバイスの継続的な管理を簡素化するための機能強化
 * 生産性向上を目的としての機能強化
 
@@ -42,8 +42,12 @@
 |Windows 10 IoT Core|IoT（Internet Of Things、モノのインターネット）向けで、小さいデバイスを対象としています。|
  
 ## バージョン、ビルド番号、エディション確認方法
-<br>
-　　スタートボタン→設定→システム→バージョン情報<br><br>
+
+* [スタートボタン]→[設定]→[システム]→[バージョン情報]
+* デスクトップ左下の検索フォームに「winver」と入力し表示される「winver」をクリック
+* 「Windows」キーを押しながら「R」キーを押すと<br>
+「ファイル名を指定して実行」ウィンドウが表示されるので名前欄に「winver」と入力し、「OK」をクリック
+* コマンドプロンプトを起動し「winver」と入力し、「Enter」キーを押す    
 
 #### 自分が使っているPCのバージョン、ビルド番号、エディション
 
@@ -81,3 +85,5 @@ Windows 10からLinuxを利用するための仕組み。
 [https://www.atmarkit.co.jp/ait/articles/1903/18/news031.html](https://www.atmarkit.co.jp/ait/articles/1903/18/news031.html)
 
 [https://pc-karuma.net/windows-10-edition/](https://pc-karuma.net/windows-10-edition/)
+
+[https://pc-karuma.net/windows-10-winver/](https://pc-karuma.net/windows-10-winver/)
