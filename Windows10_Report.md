@@ -9,3 +9,19 @@
 ***
 ## 2.Windows Sand Box
    この新機能は、CPU内の仮想マシン支援機能を使って作られる。Winodows10の仮想環境で信頼のできないソフトウェアを試す事が出来る様になる、更に、WinodowsにSand box内で行ったシステムなどの変更が一切残らないようになっているので、パソコンに何の影響も及ぼすことなくすませる事ができる。
+
+
+***
+## 3. Windows10の過去のアップデートとビルド番号
+
+|製品名　　　　　                |バージョン    |ビルド番号　|
+|:-----------------------------|:-------------|:----------|  
+|Windows10                     |1507          |10240      |
+|Windows10 Nov Update | 1511 |10586|
+|Winodws10 Anniversary Update |1607 |14393|
+|Windows10 Creaters Update |1703 | 15063|
+|Windows10 Fall Creaters Update |1709 |16299|
+|Winodows10 Apr 2018 Update |1803 |17134|
+|Windows10 Oct 2018 Update |1809 |17763|
+
+                
