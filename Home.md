@@ -15,4 +15,4 @@
 |中村 美乃里|[[Windows10(MinoriNakamura)]]|
 |松本 一将|未提出|
 |的場 光輝|[[Windows10_Report]]|
-|延 承旻|[[Windows 10 Wiki (YEON)]]|
+|延 承旻|[修正中]|
