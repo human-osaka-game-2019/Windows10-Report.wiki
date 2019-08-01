@@ -45,7 +45,8 @@
 >プログラムにおいて実行ファイルを生成することをビルドというがビルドされた  
 >実行プログラムを識別するために付けられた番号である。
 ### 自分が使っているPCのバージョン、ビルド番号  ###
->Window10 HOME(ver.1903 build.18362.145)
+>Window10 HOME(ver.1903 build.18362.145)  
+![CurrentVersion](https://github.com/KazumaOhura/PictureBox/blob/master/Windows10/version.png "Cversion")
 ---
 ## 用語 ##
 * InsiderPreviewって何？  
@@ -64,6 +65,9 @@
 >この機能はVM(仮想マシン)を用いてWindows上で  
 >Linuxカーネルを動作させることができるものである。  
 >Linuxの実行ファイルをWindowsでも実行できるようになる機能。  
+
+### 実際に導入してみた ###
+![WSL](https://github.com/KazumaOhura/PictureBox/blob/master/Windows10/WSL.png "WSL")
 ---
 ## Windowsのエディションについて ##
 ### 様々なエディション ###
