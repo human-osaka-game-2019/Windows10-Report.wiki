@@ -4,9 +4,15 @@
 
 Threshold 1: 2014. 09.~2015. 07.
 
+[![Image from Gyazo](https://i.gyazo.com/eb7254ba2b2e18aad5afe08d2a726769.png)](https://gyazo.com/eb7254ba2b2e18aad5afe08d2a726769)
+
 Threshold 2: 2015. 08.~2015. 11.
 
+[![Image from Gyazo](https://i.gyazo.com/6eff82a1fc745ffdb9c98585fc7f095d.png)](https://gyazo.com/6eff82a1fc745ffdb9c98585fc7f095d)
+
 Redstone 1: 2015. 12.~2016. 07.
+
+[![Image from Gyazo](https://i.gyazo.com/75f5fe1a58e0dfa975468dc2e7a44faa.png)](https://gyazo.com/75f5fe1a58e0dfa975468dc2e7a44faa)
 
 Redstone 2: 2016. 08.~2017. 03.
 
@@ -17,6 +23,8 @@ Redstone 4: 2017. 08.~2018. 04.
 Redstone 5: 2018. 02.~2018. 10.
 
 19H1: 2018. 07.~2019. 05.
+
+[![Image from Gyazo](https://i.gyazo.com/ec30fdb740542e2c782ea5f88a47c1c2.png)](https://gyazo.com/ec30fdb740542e2c782ea5f88a47c1c2)
 
 19H2: 2019. 05.~2019. 10.
 
@@ -157,6 +165,8 @@ ARMv7 (32 Bit) と　ARMv8 (64 Bit)を利用するWindows PhoneのMobile OSで�
 小型保安スマート装置として考案され、ARM CPU(ARMvX Series) を支援する
 
 ## UWP
+
+[![Image from Gyazo](https://i.gyazo.com/48835b32b35648d6abe5a3083ff7f99e.png)](https://gyazo.com/48835b32b35648d6abe5a3083ff7f99e)
 
 Windows 10　の一番重要な特徴の一つである「多様な製品群が一つのまとまっているフラットフォームを使う」同じ応用プログラムを多様な装置から使うことを目標としてUWP (Universal Windows Platform)が開発された。例えば、Windows Phoneと XBox Oneが DeskTop PCや Tablet PC用のWindows 10 OSと同じコードを使用する特徴を持っている。なので、上に述べたフラットフォームのどちらか一つだけを想定してアプリを制作しても他フラットフォームからUIだけをFixしてくれたら問題なくアプリが起動することである。開発コードネームで敷居を意味するThresholdはここから由来した。
 
@@ -320,3 +330,17 @@ MSから大学生たちに無料で提供している
 ## Windows 10 IoT Enterprise
 
 ## Windows 10 IoT Mobile Enterprise
+
+#　感想
+
+## Yeon's Commentate
+
+実は私にとってWindowsは3.1から接したことがある、馴染んでるはずのOSであるが、
+その当時は５、６歳の時であったためにお父さんが教えてくれた操作方法しか知らなかった。
+それから約、２０年を超えて今のWindows 10に至るが、昔のOSと比べたら確かに
+すごくきれいに、素早く、便利になったと思う。さすが、人が成長してきた間、
+OSもともに成長してきた気が誰よりも体感しやすいポジションの世代だと思う。
+まだ、プログラミングをしながら触ってない領域が（こっちの方がはるかに多いけれど）
+多く存在する。自分がこれから仕事をしながら触ることがあるかどうかわからないが、
+機会があればぜひ、おれの手で何か便利な機能を作り上げることも楽しいことになると
+思う。
