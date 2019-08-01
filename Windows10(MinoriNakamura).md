@@ -64,11 +64,19 @@ OSƒrƒ‹ƒh”Ô†[**18362**]
 
 1. **Windowsƒ{ƒ^ƒ“**‚ğ‰Ÿ‚·B@@
 
+![win](https://user-images.githubusercontent.com/51075129/62260903-957da900-b44e-11e9-9f52-f5a9ed11408e.png)
+
 1. •Ô‚Ìƒ}[ƒN‚Ì[**İ’è**]‚ğƒNƒŠƒbƒN‚·‚éB
+
+![win1](https://user-images.githubusercontent.com/51075129/62260930-aaf2d300-b44e-11e9-8c7b-e4272263c602.png)
 
 1. ƒpƒ\ƒRƒ“‚Ìƒ}[ƒN‚Ì[**ƒVƒXƒeƒ€**]‚ğƒNƒŠƒbƒN‚·‚éB
 
+![win2](https://user-images.githubusercontent.com/51075129/62260960-bd6d0c80-b44e-11e9-8c66-77eb221949c7.png)
+
 1. ¶‚É•\¦‚³‚ê‚éƒTƒCƒhƒƒjƒ…[‚Ì‰º[**ƒo[ƒWƒ‡ƒ“î•ñ**]‚ğƒNƒŠƒbƒN‚·‚éB 
+
+![win3](https://user-images.githubusercontent.com/51075129/62260978-d07fdc80-b44e-11e9-8ac0-5863d05f6ba7.png)
 
 ‚±‚ê‚É‚Ä•\¦‚³‚ê‚½**ƒo[ƒWƒ‡ƒ“**‚Æ**OSƒrƒ‹ƒh**‚ª—˜—p’†‚Ìƒo[ƒWƒ‡ƒ“‚Æ‚È‚éB
 
@@ -284,6 +292,7 @@ Windows10 Home‚ÆWindows10 Pro‚Ì‚Ç‚¿‚ç‚©‚ç‚Å‚àŠÈ’P‚ÉƒAƒbƒvƒOƒŒ[ƒh‚Å‚«‚é‚æ‚¤‚É‚È‚
 ‚³‚ÄAí—Ş‚ğ’m‚Á‚½‚¤‚¦‚Å©•ª‚Ìg‚Á‚Ä‚¢‚é‚Ì‚Í‚Ç‚ÌƒGƒfƒBƒVƒ‡ƒ“‚Å‚ ‚é‚Ì‚©‚ÌŠm”F‚ğ‚µ‚Ä‚İ‚éB
 
 [**İ’è**]¨[**ƒVƒXƒeƒ€**]¨[**ƒo[ƒWƒ‡ƒ“î•ñ**]
+![win3](https://user-images.githubusercontent.com/51075129/62261095-1d63b300-b44f-11e9-8475-5694cccac500.png)
 ‚±‚ê‚É‚Ä•\¦‚³‚ê‚½**ƒGƒfƒBƒVƒ‡ƒ“**‚ª—˜—p‚µ‚Ä‚¢‚éƒGƒfƒBƒVƒ‡ƒ“‚Æ‚È‚éB
 
 ##### ¦©•ª‚Ì—˜—p‚µ‚Ä‚¢‚éƒGƒfƒBƒVƒ‡ƒ“‚Í
