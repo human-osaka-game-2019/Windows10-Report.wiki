@@ -27,6 +27,9 @@
 設定アプリを起動して「個人用設定 > 色」を選択します。
 
 リストボックスでは以下の項目が選択可能です。
+
+[![Image from Gyazo](https://i.gyazo.com/68b02dde29bef3a0292a7630753254c6.png)](https://gyazo.com/68b02dde29bef3a0292a7630753254c6)
+
 1. 白: ライトテーマ
 
 1. 黒: ダークテーマ  
@@ -58,6 +61,8 @@ Windows 10（ホストOS）上に起動する別のWindowsデスクトップ環�
 ---
 
 >## ファイル検索機能の強化（コルタナとの分離）  
+
+[![Image from Gyazo](https://i.gyazo.com/0309355685aa9cc87f3574be924f0594.png)](https://gyazo.com/0309355685aa9cc87f3574be924f0594)
 
 これまでタスクバー内で検索機能が一体化していましたが、検索とCortana（コルタナ）に分離して別々に表示されるようになりました。  
 検索ボックスをクリックすればテキスト入力で検索、Cortana（コルタナ）のアイコンをクリックすれば音声入力ができます。  
@@ -111,6 +116,7 @@ Windows Update 適用遅延機能は、ユーザー側で、機能アップデ�
 
 品質アップデートと機能アップデートそれぞれで指定ができるようになっていますが、遅延設定を行ってもWindows Defender Antivirusの定義更新やセキュリティ更新のアップデートは行われます。
 
+[![Image from Gyazo](https://i.gyazo.com/d30f9fb2a3e08ae9bd6b80a674c10f5b.png)](https://gyazo.com/d30f9fb2a3e08ae9bd6b80a674c10f5b)
 ---
 >## 予約済み記憶域機能
 
@@ -135,6 +141,8 @@ Windows 10アップデートの際は、現行のOSを維持しながらもう1�
 **また、色の変更にも対応し、好きな色にすることができます。**
 
 テキスト位置を示すテキストカーソルも20段階で横幅を広げることができ、4Kなどの高解像度のモニタでも見やすくなります。
+
+[![Image from Gyazo](https://i.gyazo.com/cfa76f8ba69433d9f9abbd0e29f80483.png)](https://gyazo.com/cfa76f8ba69433d9f9abbd0e29f80483)
 
 ---
 
@@ -176,6 +184,9 @@ Cortanaを活用しようとすればするほどUWPアプリの登録されるW
 ---
 
 >## GameMode
+
+[![Image from Gyazo](https://i.gyazo.com/d200867ddd62e786d7250baa38031d24.png)](https://gyazo.com/d200867ddd62e786d7250baa38031d24)
+
 Creators Update (1703)  
 ゲーム関連の機能強化が大きな特徴となっています。  
 DirectX関連を除けば，ゲームに特化したWindowsの機能強化が行われるというのは今回が初めてです。
@@ -196,6 +207,8 @@ Windows 10には，どうしても動作させなくてはならないプロセ�
 
 ---
 >## Windows Mixed Reality
+
+[![Image from Gyazo](https://i.gyazo.com/9530e3eb760c9da2df4385b60b2cf4d8.png)](https://gyazo.com/9530e3eb760c9da2df4385b60b2cf4d8)
 
 Fall Creators Update(1709)  
 
@@ -227,6 +240,9 @@ PCゲーマーにとってうれしいニュースが「ゲームバー」のア
 Windowsの設定でマスターのオン/オフトグルがあるすべてのゲームでゲームモードが有効になり、Windows Updateのインストールを抑制し、**プレイの中断も強制ブロック**。  
 ゲームによっては**フレームレートの変動が少なくなり、性能の向上が期待できる**とのことだ。  
 ---
+
+[![Image from Gyazo](https://i.gyazo.com/005a2b3f0b85dae332b36482980d5f21.png)](https://gyazo.com/005a2b3f0b85dae332b36482980d5f21)
+
 ---
 
 参照  
