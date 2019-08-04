@@ -8,7 +8,7 @@
 |岡本 一真|[[Windows10 (Okamoto Kazuma)]]|
 |上久保 豪太|[[Windows10Report(KamikuboGota)]]|
 |金 虔局|[[window10 (kimgeonguk)]]|
-|玉井 智大|未提出|
+|玉井 智大|[[Windows10_tamai]]|
 |堂前 勇希|未提出|
 |戸田 宏人|[[windows10(toda hiroto)]]|
 |中島 翔馬|[[Windows10(ShoumaNakajima)]]|
